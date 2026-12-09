@@ -152,3 +152,4 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("variant", type=int, choices=variants)
     variants[parser.parse_args().variant]()
+
