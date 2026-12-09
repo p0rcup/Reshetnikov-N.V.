@@ -398,3 +398,4 @@ if __name__ == "__main__":
     parser.add_argument("exercise", type=int, choices=(1, 2), help="номер задачи")
     args = parser.parse_args()
     solve(args.variant, args.exercise)
+
